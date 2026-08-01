@@ -1,0 +1,16 @@
+{
+	"name": "inventorycdlapp",
+	"version": "1.0.0",
+	"description": "CMD Line app for inventory management for any sort of product or thing",
+	"main": "index.js",
+	"scripts": {
+		"run": "node ./index.js"
+	},
+	"keywords": [],
+	"type": "module",
+	"dependencies": {
+		"chalk": "^6.0.0",
+		"inquirer": "^14.0.2",
+		"pg": "^8.22.0"
+	}
+}
