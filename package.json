@@ -1,10 +1,11 @@
 {
-	"name": "inventorycdlapp",
+	"name": "inventorycliapp",
 	"version": "1.0.0",
 	"description": "CMD Line app for inventory management for any sort of product or thing",
 	"main": "index.js",
 	"scripts": {
-		"run": "node ./index.js"
+		"start": "node src/index.js",
+		"dev": "nodemon src/index.js"
 	},
 	"keywords": [],
 	"type": "module",
