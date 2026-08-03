@@ -46,13 +46,14 @@ export const initPrompt = async (password) => {
 
 	const answers = await inquirer.prompt([
 		{
-			type: 'rawlist',
+			type: 'select',
 			name: 'options',
 			message: 'Pick an option.',
 			choices: choices.map((choice, index) => ({
-				name: `${choice.name}`,
+				name: choice.name,
 				value: choice.value,
 			})),
+			loop: false,
 		},
 	]);
 

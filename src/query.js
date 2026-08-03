@@ -1,5 +1,5 @@
 import { Client } from 'pg';
-import { addProductPrompt } from './prompts/addproduct.js';
+import { addProductPrompt } from './query_helpers/addproduct.js';
 
 export class QUERY {
 	constructor(pass) {
@@ -11,18 +11,6 @@ export class QUERY {
 			port: 5432,
 			database: 'store_db',
 		});
-	}
-
-	async clientConnect() {
-		try {
-			await this.client.connect();
-			console.log('Successfully connected to the Database.');
-			await this.client.end();
-			return true;
-		} catch (err) {
-			console.error('Could not connect to the database: ', err);
-			return false;
-		}
 	}
 
 	async getInventory() {
