@@ -1,5 +1,6 @@
 import { Client } from 'pg';
 import { addProductPrompt } from './query_helpers/addproduct.js';
+import { addSupplierPrompt } from './query_helpers/addSupplier.js';
 
 export class QUERY {
 	constructor(pass) {
@@ -59,6 +60,14 @@ export class QUERY {
 			await addProductPrompt(this.password);
 		} catch (error) {
 			console.error(error);
+		}
+	}
+
+	async addSupplier() {
+		try {
+			await addSupplierPrompt(this.password);
+		} catch (err) {
+			console.error(err);
 		}
 	}
 }
