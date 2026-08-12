@@ -75,6 +75,9 @@ export const initPrompt = async (password) => {
 		case 'as':
 			await query.addSupplier(password);
 			break;
+		case 'rp':
+			await query.restock(password);
+			break;
 		case 'exit':
 			process.exit(0);
 		default:
